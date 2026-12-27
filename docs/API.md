@@ -34,7 +34,6 @@ With the MCP settings configured the protected comparison screen starts a read-o
 
 Errors include SESSION_REQUIRED (401), FORBIDDEN (403), STALE (409), TOO_LARGE (413) and INVALID_REQUEST (400). Re-read before export. Reports use the currently authorized state.
 
-POST /api/sample accepts only workspace and id A through F or capability. A and capability are separate explicit buttons in Workspace access for editors or owners with NVIDIA settings. The capability probe requests one structured tool proposal using synthetic A and B and checks the name and all four supporting excerpts. No proposed function is invoked. It uses a built-in synthetic string. A missing model, budget or validated result returns SAMPLE_UNAVAILABLE. Each attempt reserves 2048 tokens including a conservative prompt allowance and 512 output tokens. Configure conservative caps for the selected tokenizer. No automatic retries. Investigate provider failures before manually retrying. No provider tools or user text are enabled.
+`POST /api/sample` accepts a workspace and a fixture ID or `capability`. The route validates IDs A through F. The selected Groq provider further restricts extraction to A and B. Owners and editors can use **Workspace access** to check A or validate the proposed tool arguments for A and B. No function is executed. Text supplied by users is never forwarded to inference. Missing configuration, exhausted budgets and failed validation return `SAMPLE_UNAVAILABLE`. Each uncached attempt reserves 2,048 tokens. The GPT-OSS request caps completion at 850 tokens. Cached checks can return without another provider call. There are no automatic retries.
 
 POST /api/mcp is separate bearer-authenticated Streamable HTTP. See MCP.md.
-

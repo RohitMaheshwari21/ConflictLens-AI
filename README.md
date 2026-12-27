@@ -1,20 +1,52 @@
 # ConflictLens AI
 
-[Current release report](docs/RELEASE.md) · [Protected Preview](https://conflictlens-32y04aogb-rohitmaheshwari21s-projects.vercel.app/). The 27 December report supersedes earlier setup notes.
+[![Synthetic verification](https://github.com/RohitMaheshwari21/ConflictLens-AI/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/RohitMaheshwari21/ConflictLens-AI/actions/workflows/check.yml)
 
+**[Open the protected Vercel preview](https://conflictlens-32y04aogb-rohitmaheshwari21s-projects.vercel.app/)** · [Try it locally](#quick-start) · [Mobile view](docs/welcome-390.png) · [Release checks](docs/RELEASE.md)
 
-Private prototype for comparing English and Roman Urdu requirements. Review exact excerpts, copy a clarification draft and keep a decision history. The default mode runs deterministic rules locally and needs no credentials. Use fictional data.
+ConflictLens helps students and teams spot conflicting instructions in English and Roman Urdu. Compare a brief with a follow-up message, check the original wording, then draft a question or record a decision.
 
-## Run on Windows
+**Preview access.** Vercel requires authorization before the app opens. Once inside, choose **Try a sample** without signing in to Google. The saved online workspace is limited to approved Google testers. If you do not have preview access, the local demo needs no account, database or API key.
 
-Use Node 24 (tested with 24.12.0) and npm 11. In this folder run
+![ConflictLens homepage comparing a Friday deadline in a brief with Wednesday in a team message](docs/welcome-1440.png)
 
-```powershell
-npm.cmd ci
-npm.cmd run dev -- -H 127.0.0.1
+## An example review
+
+The project notice asks for “exactly three printed FYP copies” by 20 December. A later class message says “exactly 2 hard copies” and gives 22 December.
+
+| Detail | Project notice | Class message | Question to ask |
+| --- | --- | --- | --- |
+| Copies | 3 | 2 | Should I submit two copies or three? |
+| Deadline | 20 December 2026 | 22 December 2026 | Which deadline should I follow? |
+
+Select **See exact wording changes** to see added and removed words. **Draft one message** combines unresolved questions into editable text. You decide whether to send it. When new evidence changes a resolved instruction, the issue can reopen with its decision history intact.
+
+## Quick start
+
+Use Node.js 24 and npm 11. On Windows PowerShell, use `npm.cmd` if script execution is restricted.
+
+```sh
+git clone https://github.com/RohitMaheshwari21/ConflictLens-AI.git
+cd ConflictLens-AI
+npm ci
+npm run dev -- -H 127.0.0.1
 ```
 
-Open [localhost](http://127.0.0.1:3000). Use the same hostname each time. Demo state belongs to the browser profile and origin. No login is needed. The install copies PDF.js, Tesseract and English OCR resources into public/workers. Use npm run build and npm run start for a production build.
+Open the [local workspace](http://127.0.0.1:3000/) or the [guided introduction](http://127.0.0.1:3000/?welcome=1). Keep the same browser profile, hostname and port to return to your local reviews. Installation prepares the PDF and OCR workers automatically. Use fictional data only.
+
+| Mode | Where reviews are stored | Available inputs |
+| --- | --- | --- |
+| Local demo | Browser storage | Pasted text, TXT, exported chat, PDF, DOCX, PNG and JPEG |
+| Preview practice | Browser storage on that deployment | Built-in examples |
+| Signed-in preview | Isolated Neon PostgreSQL workspace | Built-in examples with membership controls, saved decisions and MCP verification |
+
+## How the app works
+
+1. Browser workers extract text from local files. The comparison engine uses rules to identify supported dates, quantities and delivery requirements.
+2. Each finding points to the original source version and exact excerpt. Keyword search and optional multilingual embeddings help retrieve relevant passages.
+3. Reviewers can resolve, dismiss or revisit findings and export decisions as CSV or PDF. The app never selects the authoritative instruction for them.
+
+The interface uses Next.js, React and TypeScript. Auth.js handles Google sign-in. The protected server uses Drizzle, PostgreSQL and pgvector. The Model Context Protocol (MCP) check verifies both sets of claims and the conflict evidence. Optional Groq checks are separate from comparison and receive only the two fictional samples.
 
 ## Five-minute walkthrough
 
@@ -37,7 +69,7 @@ Open [localhost](http://127.0.0.1:3000). Use the same hostname each time. Demo s
 
 ## Optional multilingual search
 
-This workspace already has the model installed. On a new machine, run `npm.cmd run model` once before starting the server. This downloads the pinned [Xenova multilingual MiniLM ONNX model](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2) and tokenizer (about 135 MB). The script checks the two large file digests and copies local browser assets. No user data is part of installation.
+Run `npm.cmd run model` once before starting the server. This downloads the pinned [Xenova multilingual MiniLM ONNX model](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2) and tokenizer (about 135 MB). The script checks the two large file digests and copies local browser assets. No user data is part of installation.
 
 In the local demo, compare sources, open **Sources** and check **Use multilingual search on this device**. First use loads the model and WASM runtime from this machine. It ranks up to 48 nonempty paragraphs from recent sources plus keyword matches. Protected mode uses a separate server-side model with pgvector when enabled. It embeds the first 12 paragraphs of each new version. Neural input is truncated to 512 characters per paragraph. Keyword search covers the remaining text. Both modes fall back to keyword and concept search if the model is unavailable. Weights are excluded from Git and Vercel uploads.
 
@@ -45,7 +77,7 @@ For example, compare “The customer can cancel their subscription at any time�
 
 ## Configuration
 
-Use .env.local for the web app. Keep secrets outside Git. Set environment variables separately for CLI database commands. Defaults need no values. Never share credentials in chat.
+For optional integrations, start from [the example settings](.env.example) and use an ignored `.env.local` for the web app. Keep secrets outside Git. Set environment variables separately for CLI database commands. Defaults need no values. Never share credentials in chat.
 
 | Setting | Purpose |
 |---|---|
@@ -87,3 +119,12 @@ Keep the local demo on port 3210. For a second protected instance, register the 
 
 For the optional Groq or NVIDIA checks, use the two explicit buttons in Workspace access only after verifying the selected free model and account terms. Leave the key empty to keep requests disabled. The recommended initial caps for the two synthetic checks are 2 requests and 4096 reserved tokens per database day. The local demo never uses the key.
 
+
+## Project resources
+
+- [API and workspace permissions](docs/API.md) · [Design decisions](docs/DECISIONS.md)
+- [Automated checks](https://github.com/RohitMaheshwari21/ConflictLens-AI/actions) · [Contributing](CONTRIBUTING.md) · [Report a bug](https://github.com/RohitMaheshwari21/ConflictLens-AI/issues/new/choose)
+
+Created by **[Rohit Maheshwari](https://github.com/RohitMaheshwari21)**
+
+© 2026 ConflictLens AI. All rights reserved.
