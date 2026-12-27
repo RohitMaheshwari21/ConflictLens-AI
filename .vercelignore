@@ -1,0 +1,16 @@
+.local/
+.next/
+.vercel/
+node_modules/
+*.tsbuildinfo
+tests/
+docs/
+PROGRESS.md
+README.md
+.github/
+public/workers/
+.env*
+test-results/
+playwright-report/
+docs/*.png
+*.log

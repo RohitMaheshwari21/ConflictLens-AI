@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "Contradiction-0",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S0 requires exactly 1 printed copies.",
+    "b": "Section S0 requires 3 total printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-1",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S1 requires exactly 2 pages.",
+    "b": "Section S1 must submit 4 pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-2",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S2 requires exactly 3 users.",
+    "b": "Section S2 must submit 5 users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-3",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S3 requires exactly 4 characters.",
+    "b": "Section S3 must submit 6 characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-4",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S4 requires exactly 5 hard copies.",
+    "b": "Section S4 must submit 7 hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-5",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S5 requires exactly 6 printed copies.",
+    "b": "Section S5 must submit 8 printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-6",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S6 requires exactly 7 pages.",
+    "b": "Section S6 must submit 9 pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-7",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S7 requires exactly 8 users.",
+    "b": "Section S7 requires 10 total users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-8",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S8 requires exactly 9 characters.",
+    "b": "Section S8 must submit 11 characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-9",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S9 requires exactly 1 hard copies.",
+    "b": "Section S9 must submit 3 hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-10",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S10 requires exactly 2 printed copies.",
+    "b": "Section S10 must submit 4 printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-11",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S11 requires exactly 3 pages.",
+    "b": "Section S11 must submit 5 pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-12",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S12 requires exactly 4 users.",
+    "b": "Section S12 must submit 6 users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-13",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S13 requires exactly 5 characters.",
+    "b": "Section S13 must submit 7 characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-14",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S14 requires exactly 6 hard copies.",
+    "b": "Section S14 requires 8 total hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-15",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S15 requires exactly 7 printed copies.",
+    "b": "Section S15 must submit 9 printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-16",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S16 requires exactly 8 pages.",
+    "b": "Section S16 must submit 10 pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-17",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S17 requires exactly 9 users.",
+    "b": "Section S17 must submit 11 users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-18",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S18 requires exactly 1 characters.",
+    "b": "Section S18 must submit 3 characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-19",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S19 requires exactly 2 hard copies.",
+    "b": "Section S19 must submit 4 hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-20",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S20 requires exactly 3 printed copies.",
+    "b": "Section S20 must submit 5 printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-21",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S21 requires exactly 4 pages.",
+    "b": "Section S21 requires 6 total pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-22",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S22 requires exactly 5 users.",
+    "b": "Section S22 must submit 7 users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-23",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S23 requires exactly 6 characters.",
+    "b": "Section S23 must submit 8 characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-24",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S24 requires exactly 7 hard copies.",
+    "b": "Section S24 must submit 9 hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-25",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S25 requires exactly 8 printed copies.",
+    "b": "Section S25 must submit 10 printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-26",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S26 requires exactly 9 pages.",
+    "b": "Section S26 must submit 11 pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-27",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S27 requires exactly 1 users.",
+    "b": "Section S27 must submit 3 users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-28",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S28 requires exactly 2 characters.",
+    "b": "Section S28 requires 4 total characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-29",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S29 requires exactly 3 hard copies.",
+    "b": "Section S29 must submit 5 hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-30",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S30 requires exactly 4 printed copies.",
+    "b": "Section S30 must submit 6 printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-31",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S31 requires exactly 5 pages.",
+    "b": "Section S31 must submit 7 pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-32",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S32 requires exactly 6 users.",
+    "b": "Section S32 must submit 8 users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-33",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S33 requires exactly 7 characters.",
+    "b": "Section S33 must submit 9 characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-34",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S34 requires exactly 8 hard copies.",
+    "b": "Section S34 must submit 10 hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-35",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S35 requires exactly 9 printed copies.",
+    "b": "Section S35 requires 11 total printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-36",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S36 requires exactly 1 pages.",
+    "b": "Section S36 must submit 3 pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-37",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S37 requires exactly 2 users.",
+    "b": "Section S37 must submit 4 users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-38",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S38 requires exactly 3 characters.",
+    "b": "Section S38 must submit 5 characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-39",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S39 requires exactly 4 hard copies.",
+    "b": "Section S39 must submit 6 hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-40",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S40 requires exactly 5 printed copies.",
+    "b": "Section S40 must submit 7 printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-41",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S41 requires exactly 6 pages.",
+    "b": "Section S41 must submit 8 pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-42",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S42 requires exactly 7 users.",
+    "b": "Section S42 requires 9 total users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-43",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S43 requires exactly 8 characters.",
+    "b": "Section S43 must submit 10 characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-44",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S44 requires exactly 9 hard copies.",
+    "b": "Section S44 must submit 11 hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-45",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 0,
+    "a": "Section S45 requires exactly 1 printed copies.",
+    "b": "Section S45 must submit 3 printed copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-46",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 1,
+    "a": "Section S46 requires exactly 2 pages.",
+    "b": "Section S46 must submit 4 pages",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-47",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 2,
+    "a": "Section S47 requires exactly 3 users.",
+    "b": "Section S47 must submit 5 users",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-48",
+    "category": "Contradiction",
+    "split": "development",
+    "family": 3,
+    "a": "Section S48 requires exactly 4 characters.",
+    "b": "Section S48 must submit 6 characters",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Contradiction-49",
+    "category": "Contradiction",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S49 requires exactly 5 hard copies.",
+    "b": "Section S49 requires 7 total hard copies",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Compatible-0",
+    "category": "Compatible",
+    "split": "development",
+    "family": 0,
+    "a": "Section S0 requires exactly 1 printed copies.",
+    "b": "Section S0 must submit 1 printed copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-1",
+    "category": "Compatible",
+    "split": "development",
+    "family": 1,
+    "a": "Section S1 requires exactly 2 pages.",
+    "b": "Section S1 must submit 2 pages",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-2",
+    "category": "Compatible",
+    "split": "development",
+    "family": 2,
+    "a": "Section S2 requires exactly 3 users.",
+    "b": "Section S2 must submit 3 users",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-3",
+    "category": "Compatible",
+    "split": "development",
+    "family": 3,
+    "a": "Section S3 requires exactly 4 characters.",
+    "b": "Section S3 must submit 4 characters",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-4",
+    "category": "Compatible",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S4 requires exactly 5 hard copies.",
+    "b": "Section S4 must submit 5 hard copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-5",
+    "category": "Compatible",
+    "split": "development",
+    "family": 0,
+    "a": "Section S5 requires exactly 6 printed copies.",
+    "b": "Section S5 must submit 6 printed copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-6",
+    "category": "Compatible",
+    "split": "development",
+    "family": 1,
+    "a": "Section S6 requires exactly 7 pages.",
+    "b": "Section S6 must submit 7 pages",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-7",
+    "category": "Compatible",
+    "split": "development",
+    "family": 2,
+    "a": "Section S7 requires exactly 8 users.",
+    "b": "Section S7 must submit 8 users",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-8",
+    "category": "Compatible",
+    "split": "development",
+    "family": 3,
+    "a": "Section S8 requires exactly 9 characters.",
+    "b": "Section S8 must submit 9 characters",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-9",
+    "category": "Compatible",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S9 requires exactly 1 hard copies.",
+    "b": "Section S9 must submit 1 hard copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-10",
+    "category": "Compatible",
+    "split": "development",
+    "family": 0,
+    "a": "Section S10 requires exactly 2 printed copies.",
+    "b": "Section S10 must submit 2 printed copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-11",
+    "category": "Compatible",
+    "split": "development",
+    "family": 1,
+    "a": "Section S11 requires exactly 3 pages.",
+    "b": "Section S11 must submit 3 pages",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-12",
+    "category": "Compatible",
+    "split": "development",
+    "family": 2,
+    "a": "Section S12 requires exactly 4 users.",
+    "b": "Section S12 must submit 4 users",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-13",
+    "category": "Compatible",
+    "split": "development",
+    "family": 3,
+    "a": "Section S13 requires exactly 5 characters.",
+    "b": "Section S13 must submit 5 characters",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-14",
+    "category": "Compatible",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S14 requires exactly 6 hard copies.",
+    "b": "Section S14 must submit 6 hard copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-15",
+    "category": "Compatible",
+    "split": "development",
+    "family": 0,
+    "a": "Section S15 requires exactly 7 printed copies.",
+    "b": "Section S15 must submit 7 printed copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-16",
+    "category": "Compatible",
+    "split": "development",
+    "family": 1,
+    "a": "Section S16 requires exactly 8 pages.",
+    "b": "Section S16 must submit 8 pages",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-17",
+    "category": "Compatible",
+    "split": "development",
+    "family": 2,
+    "a": "Section S17 requires exactly 9 users.",
+    "b": "Section S17 must submit 9 users",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-18",
+    "category": "Compatible",
+    "split": "development",
+    "family": 3,
+    "a": "Section S18 requires exactly 1 characters.",
+    "b": "Section S18 must submit 1 characters",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-19",
+    "category": "Compatible",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S19 requires exactly 2 hard copies.",
+    "b": "Section S19 must submit 2 hard copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-20",
+    "category": "Compatible",
+    "split": "development",
+    "family": 0,
+    "a": "Section S20 requires exactly 3 printed copies.",
+    "b": "Section S20 must submit 3 printed copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-21",
+    "category": "Compatible",
+    "split": "development",
+    "family": 1,
+    "a": "Section S21 requires exactly 4 pages.",
+    "b": "Section S21 must submit 4 pages",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-22",
+    "category": "Compatible",
+    "split": "development",
+    "family": 2,
+    "a": "Section S22 requires exactly 5 users.",
+    "b": "Section S22 must submit 5 users",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-23",
+    "category": "Compatible",
+    "split": "development",
+    "family": 3,
+    "a": "Section S23 requires exactly 6 characters.",
+    "b": "Section S23 must submit 6 characters",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-24",
+    "category": "Compatible",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S24 requires exactly 7 hard copies.",
+    "b": "Section S24 must submit 7 hard copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-25",
+    "category": "Compatible",
+    "split": "development",
+    "family": 0,
+    "a": "Section S25 requires exactly 8 printed copies.",
+    "b": "Section S25 must submit 8 printed copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-26",
+    "category": "Compatible",
+    "split": "development",
+    "family": 1,
+    "a": "Section S26 requires exactly 9 pages.",
+    "b": "Section S26 must submit 9 pages",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-27",
+    "category": "Compatible",
+    "split": "development",
+    "family": 2,
+    "a": "Section S27 requires exactly 1 users.",
+    "b": "Section S27 must submit 1 users",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-28",
+    "category": "Compatible",
+    "split": "development",
+    "family": 3,
+    "a": "Section S28 requires exactly 2 characters.",
+    "b": "Section S28 must submit 2 characters",
+    "label": "Compatible"
+  },
+  {
+    "id": "Compatible-29",
+    "category": "Compatible",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S29 requires exactly 3 hard copies.",
+    "b": "Section S29 must submit 3 hard copies",
+    "label": "Compatible"
+  },
+  {
+    "id": "Exception-0",
+    "category": "Exception",
+    "split": "development",
+    "family": 0,
+    "a": "Section S0 requires exactly 1 printed copies.",
+    "b": "Section S0 must submit 3 printed copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-1",
+    "category": "Exception",
+    "split": "development",
+    "family": 1,
+    "a": "Section S1 requires exactly 2 pages.",
+    "b": "Section S1 must submit 4 pages except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-2",
+    "category": "Exception",
+    "split": "development",
+    "family": 2,
+    "a": "Section S2 requires exactly 3 users.",
+    "b": "Section S2 must submit 5 users except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-3",
+    "category": "Exception",
+    "split": "development",
+    "family": 3,
+    "a": "Section S3 requires exactly 4 characters.",
+    "b": "Section S3 must submit 6 characters except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-4",
+    "category": "Exception",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S4 requires exactly 5 hard copies.",
+    "b": "Section S4 must submit 7 hard copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-5",
+    "category": "Exception",
+    "split": "development",
+    "family": 0,
+    "a": "Section S5 requires exactly 6 printed copies.",
+    "b": "Section S5 must submit 8 printed copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-6",
+    "category": "Exception",
+    "split": "development",
+    "family": 1,
+    "a": "Section S6 requires exactly 7 pages.",
+    "b": "Section S6 must submit 9 pages except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-7",
+    "category": "Exception",
+    "split": "development",
+    "family": 2,
+    "a": "Section S7 requires exactly 8 users.",
+    "b": "Section S7 must submit 10 users except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-8",
+    "category": "Exception",
+    "split": "development",
+    "family": 3,
+    "a": "Section S8 requires exactly 9 characters.",
+    "b": "Section S8 must submit 11 characters except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-9",
+    "category": "Exception",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S9 requires exactly 1 hard copies.",
+    "b": "Section S9 must submit 3 hard copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-10",
+    "category": "Exception",
+    "split": "development",
+    "family": 0,
+    "a": "Section S10 requires exactly 2 printed copies.",
+    "b": "Section S10 must submit 4 printed copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-11",
+    "category": "Exception",
+    "split": "development",
+    "family": 1,
+    "a": "Section S11 requires exactly 3 pages.",
+    "b": "Section S11 must submit 5 pages except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-12",
+    "category": "Exception",
+    "split": "development",
+    "family": 2,
+    "a": "Section S12 requires exactly 4 users.",
+    "b": "Section S12 must submit 6 users except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-13",
+    "category": "Exception",
+    "split": "development",
+    "family": 3,
+    "a": "Section S13 requires exactly 5 characters.",
+    "b": "Section S13 must submit 7 characters except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-14",
+    "category": "Exception",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S14 requires exactly 6 hard copies.",
+    "b": "Section S14 must submit 8 hard copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-15",
+    "category": "Exception",
+    "split": "development",
+    "family": 0,
+    "a": "Section S15 requires exactly 7 printed copies.",
+    "b": "Section S15 must submit 9 printed copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-16",
+    "category": "Exception",
+    "split": "development",
+    "family": 1,
+    "a": "Section S16 requires exactly 8 pages.",
+    "b": "Section S16 must submit 10 pages except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-17",
+    "category": "Exception",
+    "split": "development",
+    "family": 2,
+    "a": "Section S17 requires exactly 9 users.",
+    "b": "Section S17 must submit 11 users except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-18",
+    "category": "Exception",
+    "split": "development",
+    "family": 3,
+    "a": "Section S18 requires exactly 1 characters.",
+    "b": "Section S18 must submit 3 characters except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-19",
+    "category": "Exception",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S19 requires exactly 2 hard copies.",
+    "b": "Section S19 must submit 4 hard copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-20",
+    "category": "Exception",
+    "split": "development",
+    "family": 0,
+    "a": "Section S20 requires exactly 3 printed copies.",
+    "b": "Section S20 must submit 5 printed copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-21",
+    "category": "Exception",
+    "split": "development",
+    "family": 1,
+    "a": "Section S21 requires exactly 4 pages.",
+    "b": "Section S21 must submit 6 pages except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-22",
+    "category": "Exception",
+    "split": "development",
+    "family": 2,
+    "a": "Section S22 requires exactly 5 users.",
+    "b": "Section S22 must submit 7 users except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-23",
+    "category": "Exception",
+    "split": "development",
+    "family": 3,
+    "a": "Section S23 requires exactly 6 characters.",
+    "b": "Section S23 must submit 8 characters except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-24",
+    "category": "Exception",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S24 requires exactly 7 hard copies.",
+    "b": "Section S24 must submit 9 hard copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-25",
+    "category": "Exception",
+    "split": "development",
+    "family": 0,
+    "a": "Section S25 requires exactly 8 printed copies.",
+    "b": "Section S25 must submit 10 printed copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-26",
+    "category": "Exception",
+    "split": "development",
+    "family": 1,
+    "a": "Section S26 requires exactly 9 pages.",
+    "b": "Section S26 must submit 11 pages except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-27",
+    "category": "Exception",
+    "split": "development",
+    "family": 2,
+    "a": "Section S27 requires exactly 1 users.",
+    "b": "Section S27 must submit 3 users except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-28",
+    "category": "Exception",
+    "split": "development",
+    "family": 3,
+    "a": "Section S28 requires exactly 2 characters.",
+    "b": "Section S28 must submit 4 characters except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Exception-29",
+    "category": "Exception",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S29 requires exactly 3 hard copies.",
+    "b": "Section S29 must submit 5 hard copies except for late entrants",
+    "label": "Exception"
+  },
+  {
+    "id": "Proposed revision-0",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 0,
+    "a": "Section S0 requires exactly 1 printed copies.",
+    "b": "This replaces the notice. Section S0 must submit 3 printed copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-1",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 1,
+    "a": "Section S1 requires exactly 2 pages.",
+    "b": "This replaces the notice. Section S1 must submit 4 pages",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-2",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 2,
+    "a": "Section S2 requires exactly 3 users.",
+    "b": "This replaces the notice. Section S2 must submit 5 users",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-3",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 3,
+    "a": "Section S3 requires exactly 4 characters.",
+    "b": "This replaces the notice. Section S3 must submit 6 characters",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-4",
+    "category": "Proposed revision",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S4 requires exactly 5 hard copies.",
+    "b": "This replaces the notice. Section S4 must submit 7 hard copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-5",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 0,
+    "a": "Section S5 requires exactly 6 printed copies.",
+    "b": "This replaces the notice. Section S5 must submit 8 printed copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-6",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 1,
+    "a": "Section S6 requires exactly 7 pages.",
+    "b": "This replaces the notice. Section S6 must submit 9 pages",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-7",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 2,
+    "a": "Section S7 requires exactly 8 users.",
+    "b": "This replaces the notice. Section S7 must submit 10 users",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-8",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 3,
+    "a": "Section S8 requires exactly 9 characters.",
+    "b": "This replaces the notice. Section S8 must submit 11 characters",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-9",
+    "category": "Proposed revision",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S9 requires exactly 1 hard copies.",
+    "b": "This replaces the notice. Section S9 must submit 3 hard copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-10",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 0,
+    "a": "Section S10 requires exactly 2 printed copies.",
+    "b": "This replaces the notice. Section S10 must submit 4 printed copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-11",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 1,
+    "a": "Section S11 requires exactly 3 pages.",
+    "b": "This replaces the notice. Section S11 must submit 5 pages",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-12",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 2,
+    "a": "Section S12 requires exactly 4 users.",
+    "b": "This replaces the notice. Section S12 must submit 6 users",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-13",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 3,
+    "a": "Section S13 requires exactly 5 characters.",
+    "b": "This replaces the notice. Section S13 must submit 7 characters",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-14",
+    "category": "Proposed revision",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S14 requires exactly 6 hard copies.",
+    "b": "This replaces the notice. Section S14 must submit 8 hard copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-15",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 0,
+    "a": "Section S15 requires exactly 7 printed copies.",
+    "b": "This replaces the notice. Section S15 must submit 9 printed copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-16",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 1,
+    "a": "Section S16 requires exactly 8 pages.",
+    "b": "This replaces the notice. Section S16 must submit 10 pages",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-17",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 2,
+    "a": "Section S17 requires exactly 9 users.",
+    "b": "This replaces the notice. Section S17 must submit 11 users",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-18",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 3,
+    "a": "Section S18 requires exactly 1 characters.",
+    "b": "This replaces the notice. Section S18 must submit 3 characters",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-19",
+    "category": "Proposed revision",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S19 requires exactly 2 hard copies.",
+    "b": "This replaces the notice. Section S19 must submit 4 hard copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-20",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 0,
+    "a": "Section S20 requires exactly 3 printed copies.",
+    "b": "This replaces the notice. Section S20 must submit 5 printed copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-21",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 1,
+    "a": "Section S21 requires exactly 4 pages.",
+    "b": "This replaces the notice. Section S21 must submit 6 pages",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-22",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 2,
+    "a": "Section S22 requires exactly 5 users.",
+    "b": "This replaces the notice. Section S22 must submit 7 users",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-23",
+    "category": "Proposed revision",
+    "split": "development",
+    "family": 3,
+    "a": "Section S23 requires exactly 6 characters.",
+    "b": "This replaces the notice. Section S23 must submit 8 characters",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Proposed revision-24",
+    "category": "Proposed revision",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S24 requires exactly 7 hard copies.",
+    "b": "This replaces the notice. Section S24 must submit 9 hard copies",
+    "label": "Proposed revision"
+  },
+  {
+    "id": "Ambiguous-0",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 0,
+    "a": "Section S0 requires exactly 1 printed copies.",
+    "b": "Maybe Section S0 must submit 3 printed copies",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-1",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 1,
+    "a": "Section S1 requires exactly 2 pages.",
+    "b": "Maybe Section S1 must submit 4 pages",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-2",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 2,
+    "a": "Section S2 requires exactly 3 users.",
+    "b": "Maybe Section S2 must submit 5 users",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-3",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 3,
+    "a": "Section S3 requires exactly 4 characters.",
+    "b": "Maybe Section S3 must submit 6 characters",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-4",
+    "category": "Ambiguous",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S4 requires exactly 5 hard copies.",
+    "b": "Maybe Section S4 must submit 7 hard copies",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-5",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 0,
+    "a": "Section S5 requires exactly 6 printed copies.",
+    "b": "Maybe Section S5 must submit 8 printed copies",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-6",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 1,
+    "a": "Section S6 requires exactly 7 pages.",
+    "b": "Maybe Section S6 must submit 9 pages",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-7",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 2,
+    "a": "Section S7 requires exactly 8 users.",
+    "b": "Maybe Section S7 must submit 10 users",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-8",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 3,
+    "a": "Section S8 requires exactly 9 characters.",
+    "b": "Maybe Section S8 must submit 11 characters",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-9",
+    "category": "Ambiguous",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S9 requires exactly 1 hard copies.",
+    "b": "Maybe Section S9 must submit 3 hard copies",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-10",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 0,
+    "a": "Section S10 requires exactly 2 printed copies.",
+    "b": "Maybe Section S10 must submit 4 printed copies",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-11",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 1,
+    "a": "Section S11 requires exactly 3 pages.",
+    "b": "Maybe Section S11 must submit 5 pages",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-12",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 2,
+    "a": "Section S12 requires exactly 4 users.",
+    "b": "Maybe Section S12 must submit 6 users",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-13",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 3,
+    "a": "Section S13 requires exactly 5 characters.",
+    "b": "Maybe Section S13 must submit 7 characters",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-14",
+    "category": "Ambiguous",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S14 requires exactly 6 hard copies.",
+    "b": "Maybe Section S14 must submit 8 hard copies",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-15",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 0,
+    "a": "Section S15 requires exactly 7 printed copies.",
+    "b": "Maybe Section S15 must submit 9 printed copies",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-16",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 1,
+    "a": "Section S16 requires exactly 8 pages.",
+    "b": "Maybe Section S16 must submit 10 pages",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-17",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 2,
+    "a": "Section S17 requires exactly 9 users.",
+    "b": "Maybe Section S17 must submit 11 users",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-18",
+    "category": "Ambiguous",
+    "split": "development",
+    "family": 3,
+    "a": "Section S18 requires exactly 1 characters.",
+    "b": "Maybe Section S18 must submit 3 characters",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Ambiguous-19",
+    "category": "Ambiguous",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S19 requires exactly 2 hard copies.",
+    "b": "Maybe Section S19 must submit 4 hard copies",
+    "label": "Ambiguous"
+  },
+  {
+    "id": "Unrelated-0",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 0,
+    "a": "Section S0 requires exactly 1 printed copies.",
+    "b": "Section X must submit 3 printed copies",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-1",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 1,
+    "a": "Section S1 requires exactly 2 pages.",
+    "b": "Section X must submit 4 pages",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-2",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 2,
+    "a": "Section S2 requires exactly 3 users.",
+    "b": "Section X must submit 5 users",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-3",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 3,
+    "a": "Section S3 requires exactly 4 characters.",
+    "b": "Section X must submit 6 characters",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-4",
+    "category": "Unrelated",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S4 requires exactly 5 hard copies.",
+    "b": "Section X must submit 7 hard copies",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-5",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 0,
+    "a": "Section S5 requires exactly 6 printed copies.",
+    "b": "Section X must submit 8 printed copies",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-6",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 1,
+    "a": "Section S6 requires exactly 7 pages.",
+    "b": "Section X must submit 9 pages",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-7",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 2,
+    "a": "Section S7 requires exactly 8 users.",
+    "b": "Section X must submit 10 users",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-8",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 3,
+    "a": "Section S8 requires exactly 9 characters.",
+    "b": "Section X must submit 11 characters",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-9",
+    "category": "Unrelated",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S9 requires exactly 1 hard copies.",
+    "b": "Section X must submit 3 hard copies",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-10",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 0,
+    "a": "Section S10 requires exactly 2 printed copies.",
+    "b": "Section X must submit 4 printed copies",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-11",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 1,
+    "a": "Section S11 requires exactly 3 pages.",
+    "b": "Section X must submit 5 pages",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-12",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 2,
+    "a": "Section S12 requires exactly 4 users.",
+    "b": "Section X must submit 6 users",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-13",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 3,
+    "a": "Section S13 requires exactly 5 characters.",
+    "b": "Section X must submit 7 characters",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-14",
+    "category": "Unrelated",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S14 requires exactly 6 hard copies.",
+    "b": "Section X must submit 8 hard copies",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-15",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 0,
+    "a": "Section S15 requires exactly 7 printed copies.",
+    "b": "Section X must submit 9 printed copies",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-16",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 1,
+    "a": "Section S16 requires exactly 8 pages.",
+    "b": "Section X must submit 10 pages",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-17",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 2,
+    "a": "Section S17 requires exactly 9 users.",
+    "b": "Section X must submit 11 users",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-18",
+    "category": "Unrelated",
+    "split": "development",
+    "family": 3,
+    "a": "Section S18 requires exactly 1 characters.",
+    "b": "Section X must submit 3 characters",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Unrelated-19",
+    "category": "Unrelated",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S19 requires exactly 2 hard copies.",
+    "b": "Section X must submit 4 hard copies",
+    "label": "Unrelated"
+  },
+  {
+    "id": "Multilingual-0",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 0,
+    "a": "Section S0 requires exactly 1 printed copies.",
+    "b": "Section S0 ki 3 printed copies jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-1",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 1,
+    "a": "Section S1 requires exactly 2 pages.",
+    "b": "Section S1 ki 2 pages jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-2",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 2,
+    "a": "Section S2 requires exactly 3 users.",
+    "b": "Section S2 ki 5 users jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-3",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 3,
+    "a": "Section S3 requires exactly 4 characters.",
+    "b": "Section S3 ki 4 characters jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-4",
+    "category": "Multilingual",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S4 requires exactly 5 hard copies.",
+    "b": "Section S4 ki 7 hard copies jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-5",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 0,
+    "a": "Section S5 requires exactly 6 printed copies.",
+    "b": "Section S5 ki 6 printed copies jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-6",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 1,
+    "a": "Section S6 requires exactly 7 pages.",
+    "b": "Section S6 ki 9 pages jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-7",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 2,
+    "a": "Section S7 requires exactly 8 users.",
+    "b": "Section S7 ki 8 users jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-8",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 3,
+    "a": "Section S8 requires exactly 9 characters.",
+    "b": "Section S8 ki 11 characters jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-9",
+    "category": "Multilingual",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S9 requires exactly 1 hard copies.",
+    "b": "Section S9 ki 1 hard copies jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-10",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 0,
+    "a": "Section S10 requires exactly 2 printed copies.",
+    "b": "Section S10 ki 4 printed copies jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-11",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 1,
+    "a": "Section S11 requires exactly 3 pages.",
+    "b": "Section S11 ki 3 pages jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-12",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 2,
+    "a": "Section S12 requires exactly 4 users.",
+    "b": "Section S12 ki 6 users jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-13",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 3,
+    "a": "Section S13 requires exactly 5 characters.",
+    "b": "Section S13 ki 5 characters jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-14",
+    "category": "Multilingual",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S14 requires exactly 6 hard copies.",
+    "b": "Section S14 ki 8 hard copies jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-15",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 0,
+    "a": "Section S15 requires exactly 7 printed copies.",
+    "b": "Section S15 ki 7 printed copies jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-16",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 1,
+    "a": "Section S16 requires exactly 8 pages.",
+    "b": "Section S16 ki 10 pages jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-17",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 2,
+    "a": "Section S17 requires exactly 9 users.",
+    "b": "Section S17 ki 9 users jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-18",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 3,
+    "a": "Section S18 requires exactly 1 characters.",
+    "b": "Section S18 ki 3 characters jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-19",
+    "category": "Multilingual",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S19 requires exactly 2 hard copies.",
+    "b": "Section S19 ki 2 hard copies jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-20",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 0,
+    "a": "Section S20 requires exactly 3 printed copies.",
+    "b": "Section S20 ki 5 printed copies jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-21",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 1,
+    "a": "Section S21 requires exactly 4 pages.",
+    "b": "Section S21 ki 4 pages jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-22",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 2,
+    "a": "Section S22 requires exactly 5 users.",
+    "b": "Section S22 ki 7 users jama karwani hain.",
+    "label": "Contradiction"
+  },
+  {
+    "id": "Multilingual-23",
+    "category": "Multilingual",
+    "split": "development",
+    "family": 3,
+    "a": "Section S23 requires exactly 6 characters.",
+    "b": "Section S23 ki 6 characters jama karwani hain.",
+    "label": "Compatible"
+  },
+  {
+    "id": "Multilingual-24",
+    "category": "Multilingual",
+    "split": "held-out",
+    "family": 4,
+    "a": "Section S24 requires exactly 7 hard copies.",
+    "b": "Section S24 ki 9 hard copies jama karwani hain.",
+    "label": "Contradiction"
+  }
+]

@@ -1,0 +1,13 @@
+# Protected preview checklist
+
+[Signed-in Preview](https://conflictlens-32y04aogb-rohitmaheshwari21s-projects.vercel.app/) is ready. See [release checks](RELEASE.md). Production serves only the approved blank 404. The isolated Neon database is connected only to Preview. Migrations 001–003 passed. The following checklist applies to future deployments.
+
+1. Review [Vercel terms, especially sections 3 and 4](https://vercel.com/legal/terms) for personal use and content processing. Use fictional samples only. Check [Neon pricing](https://neon.com/pricing) and select Free with no paid overages. Verify the [NVIDIA terms](https://developer.nvidia.com/legal/terms), model-specific rights and [API capabilities](https://docs.api.nvidia.com/nim/reference/llm-apis) before enabling probes. A key alone establishes neither rights nor zero cost. Groq is active for built-in A/B examples only. NVIDIA remains disabled.
+2. Obtain explicit deployment and live database authorization. Use an isolated preview database. Follow DATABASE_DESIGN.md for migration, backup and rollback. Verify extension availability and TLS. Keep preview and production credentials separate.
+3. Set server variables from README in the preview only. The app uses VERCEL_URL for the Preview origin. Register https://<deployment-host>/api/auth/callback/google with the Preview Google client. Restrict preview access. Do not expose credentials to pull request builds. CI never migrates external databases.
+4. After authorization deploy the Next.js root with Node 24, npm ci and npm run build. Record revision and URL. Verify Google login, sign-out, expired sessions, two isolated users, viewer denial, ownership, A/B evidence, E/G history, exports and removal. Check unauthenticated routes, cross-workspace IDs and MCP Inspector. Run the three agent checkpoints with trusted credentials.
+5. Only if permitted and free, set finite request and token budgets. Probe fixture A once via POST /api/sample. Check JSON response format, parameter support, exact quote validation, latency, usage and cache hits. Use the separate A/B capability button for one tool-format check under the same budget. Never grant execution to model output. Avoid retry loops. Keep live inference disabled if unclear.
+6. Inspect logs for source text, credentials and excess usage. Keep client data and public uploads blocked. Promote only after access, provider, privacy and budget checks. Record actual URL, revision and test results in PROGRESS.md.
+7. Revert to the prior compatible deployment if checks regress. Preserve data. Disable live inference by removing the budget settings. Never downgrade schema destructively.
+
+
